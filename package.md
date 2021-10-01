@@ -1,1 +1,0 @@
-1 pr supp d prn mdu fp
