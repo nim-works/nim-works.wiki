@@ -6,3 +6,4 @@ Nim.Works Specification
 ### Specification
 
 - [Overview](Specification)
+  - [[packages]]
