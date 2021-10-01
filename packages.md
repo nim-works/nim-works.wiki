@@ -6,8 +6,6 @@ This is going to be the specs for what a package or something is
 
 
 
-## Details
-
-> [Wiki](Home) ▸ [[Specification]] ▸ [packages](#overview) ▸ **Details**
+## [[[caret-up.svg|alt="up-caret"|height=24px|width=24px]]](#Overview)Details
 
 and stuff
